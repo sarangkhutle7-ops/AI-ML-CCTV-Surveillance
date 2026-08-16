@@ -1,0 +1,21 @@
+# Core ML Framework
+torch
+torchvision
+
+# Computer Vision & Image Processing
+opencv-python
+
+# YOLO Object Detection
+ultralytics
+
+# Data Manipulation & Analysis
+numpy
+pandas
+
+# Visualization
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+PyYAML
